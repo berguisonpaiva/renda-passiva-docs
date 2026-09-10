@@ -1,0 +1,107 @@
+:root {
+  --ground: #FAFAF6;
+  --surface: #FFFFFF;
+  --ink: #1A1E17;
+  --ink-soft: #4C5346;
+  --rule: #E1E4D8;
+  --accent: #4B7410;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ground: #14170F;
+    --surface: #1B1F17;
+    --ink: #E8EBDF;
+    --ink-soft: #AEB5A2;
+    --rule: #2C3226;
+    --accent: #B7DF5C;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--ground);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 56px 22px 96px;
+}
+
+header {
+  border-bottom: 1px solid var(--rule);
+  padding-bottom: 22px;
+  margin-bottom: 34px;
+}
+
+.eyebrow {
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 8px;
+}
+
+h1 {
+  font-size: clamp(28px, 5vw, 38px);
+  line-height: 1.15;
+  letter-spacing: -.01em;
+  margin: 0 0 10px;
+  text-wrap: balance;
+}
+
+.updated { margin: 0; color: var(--ink-soft); font-size: 14.5px; }
+
+h2 {
+  font-size: 21px;
+  line-height: 1.25;
+  margin: 40px 0 12px;
+  padding-top: 4px;
+}
+
+p { margin: 0 0 16px; }
+ul { margin: 0 0 16px; padding-left: 22px; }
+li { margin-bottom: 7px; }
+strong { font-weight: 600; }
+
+a { color: var(--accent); text-underline-offset: 2px; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+.callout {
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: 10px;
+  padding: 18px 20px;
+  margin: 0 0 16px;
+}
+
+.fill {
+  background: #FFF3CD;
+  color: #6B4F00;
+  border-radius: 4px;
+  padding: 1px 6px;
+  font-weight: 600;
+}
+
+@media (prefers-color-scheme: dark) {
+  .fill { background: #3A2F0B; color: #E8CE7A; }
+}
+
+nav.links { display: flex; gap: 18px; flex-wrap: wrap; margin-top: 20px; }
+
+footer {
+  margin-top: 56px;
+  padding-top: 22px;
+  border-top: 1px solid var(--rule);
+  color: var(--ink-soft);
+  font-size: 14.5px;
+}
